@@ -1,0 +1,26 @@
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:orientation="vertical" android:padding="12dp"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/item_background"
+    android:layout_marginBottom="8dp">
+
+    <TextView
+        android:id="@+id/tvItemAmount"
+        android:text="$0.00"
+        android:textSize="18sp"
+        android:textStyle="bold"
+        android:textColor="#000"/>
+
+    <TextView
+        android:id="@+id/tvItemNote"
+        android:text="Note"
+        android:textSize="14sp"
+        android:textColor="#555"/>
+
+    <TextView
+        android:id="@+id/tvItemDate"
+        android:text="2026-03-12"
+        android:textSize="12sp"
+        android:textColor="#888"/>
+</LinearLayout>
